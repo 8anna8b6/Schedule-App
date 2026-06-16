@@ -1,4 +1,4 @@
-#Schedule App
+## Schedule App
 
 An Android calendar and task manager built with Java and Android Studio.  
 View your monthly schedule, add tasks with time, and manage daily events — all saved locally.
